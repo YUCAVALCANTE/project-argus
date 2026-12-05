@@ -1,0 +1,8 @@
+# Fonte principal do Sprint 01. Preenchido na v0.1.
+fonte: compras_gov_br
+documentacao: https://dadosabertos.compras.gov.br/swagger-ui/index.html
+modulos: [contratacoes, itens, precos_praticados]
+recorte_sprint_01: {ano: 2025, categoria_candidata: "papel A4 75 g/m2"}
+paginacao: obrigatoria
+retries: {max: 5, backoff: exponencial}
+manifesto: [source, endpoint, params, retrieved_at, schema_version, sha256, bytes, row_count, partition, run_id, status, error_class, license_note, access_scope]

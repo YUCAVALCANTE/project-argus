@@ -1,0 +1,10 @@
+# Regra candidata (EREE). Escore de triagem, nunca probabilidade de fraude.
+rule_id: desvio_de_preco
+version: 1
+populacao: itens com comparáveis válidos anteriores ao corte
+estimador: mediana
+dispersao: MAD
+minimo_comparaveis: a definir no piloto
+mad_zero: abster
+status_possiveis: [calculado, nao_aplicavel, desconhecido, revisao_necessaria]
+interpretacoes_alternativas: [especificacao, embalagem, escala, localizacao, data, condicao_de_entrega]

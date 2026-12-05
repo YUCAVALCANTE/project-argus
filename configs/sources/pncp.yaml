@@ -1,0 +1,5 @@
+# Conferência de correspondências. Preenchido na v0.1.
+fonte: pncp
+documentacao: https://pncp.gov.br/manual/pt-br/latest/singlehtml/
+apis: [consulta, integracao_leitura]
+manifesto: herda de compras_gov.yaml

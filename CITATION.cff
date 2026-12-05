@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, por favor cite-o assim."
+title: "Argus: Open Algorithmic Public Procurement Audit Engine"
+authors:
+  - family-names: Cavalcante
+    given-names: Yury
+version: 0.0.1
+date-released: 2026-12-05
+license: Apache-2.0
+repository-code: "https://github.com/YUCAVALCANTE/project-argus"
+url: "https://yucavalcante.com/project-argus/"
+keywords: [public procurement, audit, entity resolution, semantic search, robust statistics, temporal graphs, Brazil]
