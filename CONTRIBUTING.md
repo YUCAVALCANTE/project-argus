@@ -1,6 +1,6 @@
 # Como contribuir
 
-O projeto está em concepção; o desenvolvimento começa em janeiro de 2030. Sugestões de literatura, fontes e críticas ao método
+O projeto está em concepção; o desenvolvimento começa em julho de 2028. Sugestões de literatura, fontes e críticas ao método
 são bem-vindas desde já, por issue.
 
 * Issues pequenas, com hipótese, critério de aceite e evidência.

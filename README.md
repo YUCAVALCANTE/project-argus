@@ -7,14 +7,14 @@ Infraestrutura aberta para analisar compras públicas com dados oficiais: integr
 
 <p align="center">
 <img alt="status" src="https://img.shields.io/badge/status-proposta%20de%20pesquisa-5856d6">
-<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jan%2F2030-007aff">
-<img alt="v1.0" src="https://img.shields.io/badge/v1.0-dez%2F2030-34c759">
+<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jul%2F2028-007aff">
+<img alt="v1.0" src="https://img.shields.io/badge/v1.0-dez%2F2028-34c759">
 <img alt="licença" src="https://img.shields.io/badge/licen%C3%A7a-Apache%202.0-8e8e93">
 </p>
 
 <p align="center"><a href="https://yucavalcante.com/project-argus/"><b>Página do projeto</b></a> · <a href="ROADMAP.md">Roadmap</a> · <a href="ARCHITECTURE.md">Arquitetura</a> · <a href="research/proposta/Project_Argus_v0.1.docx">Proposta técnica (v0.1)</a></p>
 
-> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação nem resultado experimental. **Indicadores do Argus não são prova de ilícito, sobrepreço ou dano ao erário.** O desenvolvimento começa em **janeiro de 2030**.
+> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação nem resultado experimental. **Indicadores do Argus não são prova de ilícito, sobrepreço ou dano ao erário.** O desenvolvimento começa em **julho de 2028**.
 
 ---
 
@@ -54,24 +54,24 @@ A estatística de preços (mediana, MAD, regressão quantílica) fica em [`price
 
 ## Roadmap e prazos
 
-Desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2030**, com apoio de especialistas na anotação e validação. Cada release só fecha quando cumpre o critério de aceite.
+Desenvolvimento individual em tempo parcial, de **julho a dezembro de 2028**, com apoio de especialistas na anotação e validação. Cada release só fecha quando cumpre o critério de aceite.
 
 | Período | Release | Critério de aceite |
 |---|---|---|
-| jan – fev 2030 | **v0.1 Foundation** | Catálogo de fontes, conectores e snapshots com manifesto |
-| fev – mar 2030 | **v0.2 Data Engine** | Modelo canônico, qualidade e identidade (ERE) |
-| mar – mai 2030 | **v0.3 Semantic Matching** | Motor de comparáveis (SPME) com abstenção |
-| abr – mai 2030 | **v0.4 Price Reference** | Referências robustas com corte temporal |
-| mai – jul 2030 | **v0.5 Temporal Graph** | Grafo temporal e indicadores com cobertura (TGAE) |
-| jun – jul 2030 | **v0.6 Evidence Engine** | Regras versionadas e pacotes de evidência (EREE) |
-| jun – set 2030 | **v0.7 Independent Benchmark** | Anotação, revisão independente e ablações |
-| ago – out 2030 | **v0.8 Developer Platform** | CLI e API versionadas |
-| set – nov 2030 | **v0.9 Audit Workbench** | Interface de revisão |
-| nov – dez 2030 | **v1.0 Research Release** | Benchmark integrado e relatório |
+| jul 2028 | **v0.1 Foundation** | Catálogo de fontes, conectores e snapshots com manifesto |
+| jul – ago 2028 | **v0.2 Data Engine** | Modelo canônico, qualidade e identidade (ERE) |
+| ago – set 2028 | **v0.3 Semantic Matching** | Motor de comparáveis (SPME) com abstenção |
+| ago – set 2028 | **v0.4 Price Reference** | Referências robustas com corte temporal |
+| set – out 2028 | **v0.5 Temporal Graph** | Grafo temporal e indicadores com cobertura (TGAE) |
+| set – out 2028 | **v0.6 Evidence Engine** | Regras versionadas e pacotes de evidência (EREE) |
+| set – nov 2028 | **v0.7 Independent Benchmark** | Anotação, revisão independente e ablações |
+| out – nov 2028 | **v0.8 Developer Platform** | CLI e API versionadas |
+| nov – dez 2028 | **v0.9 Audit Workbench** | Interface de revisão |
+| dez 2028 | **v1.0 Research Release** | Benchmark integrado e relatório |
 
 Detalhes e o primeiro sprint em [ROADMAP.md](ROADMAP.md). Cada release é um *milestone* no GitHub.
 
-### Primeira entrega (Research Sprint 01, jan–fev 2030)
+### Primeira entrega (Research Sprint 01, jul 2028)
 
 > Catálogo + atributos + busca semântica selecionam compras de **papel A4 75 g/m²** realmente comparáveis melhor que o CATMAT sozinho?
 

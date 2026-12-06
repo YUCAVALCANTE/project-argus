@@ -1,23 +1,23 @@
 # Roadmap
 
-Plano de desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2030**, depois dos projetos Daedalus (2027),
-Veritas (2028) e Horizon (2029). Os prazos são estimativas, não promessa: dependem dos dados, da revisão especializada e dos
+Plano de desenvolvimento individual em tempo parcial, de **julho a dezembro de 2028**, depois dos projetos Daedalus (jan–jun 2027),
+Veritas (jul–dez 2027) e Horizon (jan–jun 2028). Os prazos são estimativas, não promessa: dependem dos dados, da revisão especializada e dos
 resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 
 <p align="center"><img src="docs/figuras/cronograma.png" alt="Cronograma de 12 meses: pesquisa e dados, identidade e preços, grafo e indicadores, validação humana, API e Workbench, release científico" width="85%"></p>
 
 | Mês do projeto (proposta) | Calendário | Foco |
 |---|---|---|
-| M1–M3 | jan – mar 2030 | Dados reais, legislação, mapeamento e qualidade |
-| M3–M5 | mar – mai 2030 | Identidade e comparabilidade |
-| M5–M7 | mai – jul 2030 | Grafos e regras |
-| M6–M9 | jun – set 2030 | Anotação e validação, com especialistas |
-| M8–M11 | ago – nov 2030 | API e Workbench |
-| M11–M12 | nov – dez 2030 | Release científico |
+| M1–M2 | jul – ago 2028 | Dados reais, legislação, mapeamento e qualidade |
+| M2–M3 | ago – set 2028 | Identidade e comparabilidade |
+| M3–M4 | set – out 2028 | Grafos e regras |
+| M3–M5 | set – nov 2028 | Anotação e validação, com especialistas |
+| M4–M6 | out – dez 2028 | API e Workbench |
+| M6 | dez 2028 | Release científico |
 
 ## Releases
 
-### v0.1 Foundation · jan – fev 2030
+### v0.1 Foundation · jul 2028
 
 **Critério de aceite:** Catálogo de fontes, conectores e snapshots com manifesto.
 
@@ -26,7 +26,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Conectores com paginação, retries com backoff, fila de exceções e manifesto (URL, parâmetros, SHA-256, schema_version)
 - [ ] Verificação de completude: contagens por período, registros únicos e totais
 
-### v0.2 Data Engine · fev – mar 2030
+### v0.2 Data Engine · jul – ago 2028
 
 **Critério de aceite:** Modelo canônico, qualidade e identidade.
 
@@ -35,7 +35,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Regras de qualidade com quarentena e relatório de cobertura
 - [ ] ERE: identificadores oficiais como texto (CNPJ alfanumérico), aliases e casos ambíguos sem vínculo
 
-### v0.3 Semantic Matching · mar – mai 2030
+### v0.3 Semantic Matching · ago – set 2028
 
 **Critério de aceite:** Motor de comparáveis com razões de inclusão, exclusão e abstenção.
 
@@ -44,7 +44,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Reranker com filtro de compatibilidade que não reintroduz candidatos incompatíveis
 - [ ] Protocolo de anotação comparável / incompatível / indeterminado
 
-### v0.4 Price Reference · abr – mai 2030
+### v0.4 Price Reference · ago – set 2028
 
 **Critério de aceite:** Referências robustas, só com compras anteriores ao corte.
 
@@ -53,7 +53,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Regressão quantílica (Q10/Q50/Q90) e avaliação de cobertura fora da amostra
 - [ ] IPCA só como análise de sensibilidade
 
-### v0.5 Temporal Graph · mai – jul 2030
+### v0.5 Temporal Graph · set – out 2028
 
 **Critério de aceite:** Grafo temporal e indicadores com denominadores claros.
 
@@ -62,7 +62,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] HHI e recorrência por mercado (objeto, região, período)
 - [ ] Comparação com indicadores equivalentes do Cardinal
 
-### v0.6 Evidence Engine · jun – jul 2030
+### v0.6 Evidence Engine · set – out 2028
 
 **Critério de aceite:** Regras versionadas e pacotes de evidência reproduzíveis.
 
@@ -71,7 +71,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Revisão humana: pendente, inconclusivo, descartado ou encaminhado, com histórico
 - [ ] Pesos explícitos e análise de sensibilidade do ranking
 
-### v0.7 Independent Benchmark · jun – set 2030
+### v0.7 Independent Benchmark · set – nov 2028
 
 **Critério de aceite:** Anotação, revisão independente e ablações.
 
@@ -80,7 +80,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] E01–E07 com intervalos de confiança por bootstrap (reamostragem por processo)
 - [ ] Isolation Forest, LightGBM e GNN só contra baselines fortes
 
-### v0.8 Developer Platform · ago – out 2030
+### v0.8 Developer Platform · out – nov 2028
 
 **Critério de aceite:** CLI e API versionadas.
 
@@ -89,7 +89,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Assistente opcional (RAG + MCP) somente leitura
 - [ ] E08: lexical × vetorial × híbrido em escala (100 mil a 10 milhões de registros reais)
 
-### v0.9 Audit Workbench · set – nov 2030
+### v0.9 Audit Workbench · nov – dez 2028
 
 **Critério de aceite:** Interface de revisão.
 
@@ -98,7 +98,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Área de revisão com observações, correções e razões de encerramento
 - [ ] Tabelas navegáveis, contraste e alternativas textuais aos grafos
 
-### v1.0 Research Release · nov – dez 2030
+### v1.0 Research Release · dez 2028
 
 **Critério de aceite:** Benchmark integrado e relatório.
 
@@ -107,7 +107,7 @@ resultados anteriores. O cronograma não pressupõe financiamento nem equipe.
 - [ ] Revisão de linguagem, privacidade e segurança antes de qualquer interface pública
 - [ ] Artigo candidato: Argus, arquitetura aberta e benchmark integrado
 
-## Research Sprint 01 (jan – fev 2030)
+## Research Sprint 01 (jul 2028)
 
 **Pergunta:** a combinação de catálogo, atributos e busca semântica melhora a seleção de compras de papel A4 efetivamente
 comparáveis frente à seleção por CATMAT isolado?
