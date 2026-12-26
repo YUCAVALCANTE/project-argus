@@ -60,5 +60,10 @@ function desenhar() {
 }
 for (const r of [r1, r2]) r.addEventListener('click', () => { r.setAttribute('aria-pressed', String(r.getAttribute('aria-pressed') !== 'true')); desenhar(); });
 redesenhar.push(desenhar);
+// A faixa de olhos anda devagar e pode ser parada.
+$('#pausa').addEventListener('click', (e) => {
+  const parada = $('.tira').classList.toggle('parada');
+  e.currentTarget.setAttribute('aria-pressed', String(parada));
+});
 
 aplicarIdioma(inicial);
